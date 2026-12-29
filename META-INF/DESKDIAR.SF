@@ -1,0 +1,20 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: +WTjKPhbofKWnoVf5lMXcYAI3a14aUN9yx2l1snOIlQ=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: pyVpBv1CSv4wU08OHi4qG6dLfTl4XZRaaLG24W6wrkM=
+
+Name: assets/index.html
+SHA-256-Digest: yXXLHuuW0a2EybO44KvYkA3+LSwu/xyeycDQYeIAKuM=
+
+Name: classes.dex
+SHA-256-Digest: aSiBl1/nJKm4HMnLLG6rLjvz4fQBkbY8f4dXU/96PEA=
+
+Name: res/drawable/ic_launcher.png
+SHA-256-Digest: NYREv4x9yS5/UU/4EXaxi2KgQO3ND7i7NlW8n46yy8o=
+
+Name: resources.arsc
+SHA-256-Digest: CV/mZF44TfWendcCmPee7t330PCTd2NCmtoCi/kYyAs=
+

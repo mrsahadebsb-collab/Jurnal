@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: Uc1ByF2w4WN7PBiuQzdOyb98nZWcHobyI7upzwBUTJY=
+
+Name: assets/index.html
+SHA-256-Digest: V+MvAMoQz8TooLdGY7vmwcnULuW8hbCznXt4PVGub/E=
+
+Name: classes.dex
+SHA-256-Digest: PMvqR8AIoLA3t70Qm0Ye12Uhz8RTtN3N4Z4nvZjRp/0=
+
+Name: res/drawable/ic_launcher.png
+SHA-256-Digest: w76MCNttT8FjDHdyNoj9Ty0czQ71nlso0wVs6fVt+rM=
+
+Name: resources.arsc
+SHA-256-Digest: WOm/uNEAu18YnYY9TTMuGJ17bDv/NV6UEbg3Qvh4PCU=
+

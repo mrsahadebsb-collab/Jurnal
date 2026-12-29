@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+env/
+ENV/
+.build/
+.develop.cfg
+.tox
+
+# SQLite
+*.sqlite
+*.db
+data/database.sqlite
+
+# Flutter
+.build/
+/.dart_tool/
+/ flutter_test/
+/linux/
+/macos/
+/windows/
+/ios/
+/android/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Docker
+.docker/
+compose.yaml
+compose.override.yaml
+
+# Outputs
+build/
+release/
+apk/
+appbundle/
+
+# pytest
+.pytest_cache/
