@@ -6,7 +6,7 @@ from sqlalchemy import create_engine, MetaData
 from sqlalchemy.orm import declarative_base, Session
 from sqlalchemy.pool import StaticPool
 
-from backend.app.core.config import settings
+from app.core.config import settings
 
 
 # Determine database type from settings
